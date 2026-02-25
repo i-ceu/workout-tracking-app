@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "WorkoutAI",
+    "slug": "workout-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTabletMode": false,
+      "bundleIdentifier": "com.workoutai.app",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSCameraUsageDescription": "We need camera access to track your exercise form",
+        "NSMicrophoneUsageDescription": "We need microphone access for audio feedback",
+        "NSMotionUsageDescription": "We need motion sensor access to detect movement"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.workoutai.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow WorkoutAI to access your camera to track exercise form."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "audioRecordingPermission": "Allow WorkoutAI to access your microphone for form feedback."
+        }
+      ]
+    ]
+  }
+}
